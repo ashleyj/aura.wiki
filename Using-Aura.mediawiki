@@ -101,3 +101,12 @@
                               one character from the specified set of
                               characters.: separated list of directories,
                               JAR archives, and ZIP
+
+
+== Aura Distribution ==
+
+If you've extracted the aura distribution tar.gz (created by the distTargz gradle task) somewhere, you can reference this by using the AURA_DIST environment variable.
+
+ $ tar zxvf ~/aura-dist.tar.gz
+ $ export AURA_DIST=~/aura-dist
+ $ ~/bin/aura -c ./classes com.example.HelloWorld
