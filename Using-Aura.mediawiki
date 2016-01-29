@@ -1,0 +1,103 @@
+==Command Line usage==
+
+
+ usage: aura [args] mainClass
+ -?,--help                    Print usage
+ -b,--bootclasspath <arg>     : separated list of directories, JAR
+                              archives, and ZIP  archives to search for
+                              class files. Used to locate the
+                              java.* and javax.* classes. Default is
+                              <aura-home>/lib/robovm-rt.jar.
+ -c,--classpath <arg>         separated list of directories, JAR archives,
+                              and ZIP archives to search for class files.
+ -C,--cache <arg>             Directory where cached compiled class files
+                              will be placed. Default is ~/.aura/cache
+ -cc <arg>                    Path to the c compiler binary. gcc and clang
+                              are supported
+    --clean                   Compile class files even if a compiled
+                              version already exists in the cache
+ -D,--dump <arg>              Dumps a configuration XML file to the
+                              specified file. Specify '-' to dump the
+                              config to stdout.
+ -d <arg>                     Install the generated executable and other
+                              files in <dir>. Default is
+                              <cwd>/<executableName>. Ignored if -run is
+                              specified
+ -F,--frameworks <arg>         : separated list of frameworks that should
+                              be included when linking the final
+                              executable.
+ -f,--config <arg>            Reads the specified configuration XML file.
+                              Values set in the file will override values
+                              set earlier in the command line. Later
+                              options will override values set in the XML
+                              file. Can be specified multiple times to
+                              read multiple config files
+    --forcelink <arg>         ':' separated list of class patterns
+                              matching classes that must be linked in even
+                              if not referenced (directly or indirectly)
+                              from the main class. If no main class is
+                              specified all classes will be linked in
+                              unless this option has been given. A pattern
+                              is an ANT style path pattern, e.g.
+                              com.foo.**.bar.*.Main. An alternative syntax
+                              using # is also supported, e.g.
+                              com.##.#.Main.
+ -g,--use-debug-libs          Link against debug libs
+ -h,--home <arg>              Directory where Aura runtime has been
+                              installed. Default search path: $AURA_HOME,
+                              ~/Applications/aura~/.aura/home,
+                              /usr/local/lib/aura, /opt/aura,
+                              /usr/lib/aura
+ -I,--dumpintermediates       Dump intermediates
+    --J <arg>                 Use main class as specified by the manifest
+                              in this JAR archive.
+ -j,--threads <arg>           The number of threads to use during class
+                              compilation. By default the number returned
+                              by Runtime.availableProcessors() will be
+                              used (4 on this host).
+ -l,--libs <arg>              : separated list of static library files
+                              (.a), object files (.o) and system libraries
+                              that should be included when linking the
+                              final executable
+ -m,--treeshake <arg>         The tree shaking algorithm to use. 'none',
+                              'conservative' or'aggressive'. 'aggressive'
+                              will remove all unreachable method
+                              implementations when it's safe to do so.
+                              'conservative' only removes unreachable
+                              methods marked as @WeaklyLinked. Methods in
+                              the main class and in force linked classes
+                              will never be stripped. Default is 'none'
+ -n,--dynamicjni              Dynamic JNI
+ -o,--out <arg>               The name of the target binary.
+ -p,--properties <arg>        Properties [key=value]. Valid properties:
+                              os, arch, cpu,target
+    --run                     Run the executable directly without
+                              installing it (-d is ignored). The
+                              executable will be executed from the
+                              temporary dir specified with -tmp.
+ -s,--skipruntime             Do not add default runtime jar(aura-rt.jar)
+                              to bootclasspath
+ -t,--tmp <arg>               Directory where temporary files will be
+                              placed during compilation. By default a new
+                              dir will be created under ${java.io.tmpdir}
+ -u,--unhidesymbols <arg>       : separated list of global hidden symbols
+                              in linked in static libraries or frameworks
+                              that should be unhidden to be accessible to
+                              bro @Bridge methods. Wildcards are not
+                              supported. Unhidden symbols will always be
+                              exported.
+ -v,--verbose                 Verbose output
+    --version                 Print version information
+ -w,--weakframeworks <arg>     : separated list of frameworks that should
+                              be weakly linked into the final executable.:
+                              separated list of frameworks that should be
+                              included
+ -x,--exportedsymbols <arg>     : separated list of symbols that should be
+                              exported when linking the executable. This
+                              can be used when linking in function which
+                              will be called using bro. Wildcards can be
+                              used. * matches zero or more characters, ?
+                              matches one character. [abc], [a-z] matches
+                              one character from the specified set of
+                              characters.: separated list of directories,
+                              JAR archives, and ZIP
