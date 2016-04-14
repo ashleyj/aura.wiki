@@ -1,7 +1,7 @@
 
 ### Clone the main repository
 
-`$ git https://github.com/ashleyj/aura.git`
+`$ git clone --recursive https://github.com/ashleyj/aura.git`
 
 ### Compile the native libraries
 
