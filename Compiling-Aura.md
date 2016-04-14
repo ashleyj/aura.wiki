@@ -15,5 +15,6 @@
 
 `$ ./gradlew distTargz`
 
+The resulting file will be created in build/distributions/
 
 
