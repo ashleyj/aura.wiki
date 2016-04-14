@@ -103,10 +103,16 @@
                               JAR archives, and ZIP
 
 
-== Aura Distribution ==
+== Aura Example Usage ==
+Using a HelloWorld.java example:
 
-If you've extracted the aura distribution tar.gz (created by the distTargz gradle task) somewhere, you can reference this by using the AURA_DIST environment variable.
+ package com.example
+ public class HelloWorld {
+    public static void main (String[] args) {
+          System.out.println("Hello,World");
+    }
+ }
 
  $ tar zxvf ~/aura-dist.tar.gz
- $ export AURA_DIST=~/aura-dist
- $ ~/bin/aura -c ./classes com.example.HelloWorld
+ $ javac -d classes HelloWorld.java
+ $ bin/aura -c ./classes com.example.HelloWorld
