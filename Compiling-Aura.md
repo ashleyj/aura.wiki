@@ -7,6 +7,11 @@
 
 `$ cd aura && vm/build.sh`
 
+### Compile LLVM libraries
+This step isn't 'necessary', but required if the libraries are missing from your architecture, or you want to build using specific flags
+
+`$ cd llvm && ./build.sh`
+
 ### Compile the java libraries
 
 `$ ./gradlew build`
