@@ -1,3 +1,17 @@
+###Dependencies
+
+For Linux apt based distributions, the following packages should be enough to build Aura
+
+`build-essential gcc-multilib g++-multilib openjdk-7-jdk zlibc`
+ 
+For all other operating systems and other Linux distributions, the following non-exhaustive list has been tested:
+* g++ 4.8.5
+* gcc 4.8.5
+* libc6-dev
+* zlibc 1.2.7
+* patch 2.7.1 (higher versions of 'patch' have caused build errors)
+* GNU Make 3.82
+* cpp 4.8.5
 
 ### Clone the main repository
 
@@ -8,7 +22,7 @@
 `$ cd aura && vm/build.sh`
 
 ### Compile LLVM libraries
-This step isn't 'necessary', but required if the libraries are missing from your architecture, or you want to build using specific flags
+This step isn't 'necessary', but required if the libraries are missing for your architecture, or you want to build using specific flags
 
 `$ cd llvm && ./build.sh`
 
