@@ -14,6 +14,7 @@ For all other operating systems and other Linux distributions, the following non
 * cpp 4.8.5
 * cmake 2.8.8+
 * git 2.7.4+
+* libxml2 2.9.1
 
 ### Clone the main repository
 
