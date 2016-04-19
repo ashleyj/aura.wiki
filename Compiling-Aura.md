@@ -12,6 +12,8 @@ For all other operating systems and other Linux distributions, the following non
 * patch 2.7.1 (higher versions of 'patch' have caused build errors)
 * GNU Make 3.82
 * cpp 4.8.5
+* cmake 2.8.8+
+* git 2.7.4+
 
 ### Clone the main repository
 
